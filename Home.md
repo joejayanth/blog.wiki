@@ -1,7 +1,5 @@
-Welcome to the blog wiki!
+# Welcome to my PM blog
 
-## Testing this wiki feature
+I tried a lot of places to blog and now I'm exploring this to write what I have learnt in product management.
 
-This is a new paragraph.
-
-_This is in italics_
+## List of posts: 
